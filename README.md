@@ -5,7 +5,7 @@
 <img src="frontend/public/distil-brand-logo.svg" alt="Distil Brand Logo" width="420" />
 
 <p align="center">
-  <strong>Read Less. Understand More.</strong><br />
+  <strong>Read Less.Understand More.</strong><br />
   Upload complex legal agreements, Terms &amp; Conditions, privacy policies, or academic research papers.<br />
   Ask natural-language questions and receive strictly grounded answers backed by verbatim source passage citations.
 </p>
