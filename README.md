@@ -7,7 +7,7 @@
 <p align="center">
   <strong>Read Less.Understand More.</strong><br />
   Upload complex legal agreements,Terms &amp; Conditions,privacy policies,or academic research papers.<br />
-  Ask natural-language questions and receive strictly grounded answers backed by verbatim source passage citations.
+  Ask natural language questions and receive strictly grounded answers backed by verbatim source passage citations.
 </p>
 
 </div>
