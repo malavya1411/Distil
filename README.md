@@ -18,7 +18,7 @@
 
 - [Key Working](#key-working)
 - [Tech Stack](#tech-stack)
-- [System Architecture & End-to-End Pipeline](#system-architecture--end-to-end-pipeline)
+- [System Architecture & End to-End Pipeline](#system-architecture--end-to-end-pipeline)
 - [Architecture Trade-offs](#architecture-trade-offs)
 - [In-Depth Architectural Components](#in-depth-architectural-components)
 - [Grounding Prompt Contract](#grounding-prompt-contract)
